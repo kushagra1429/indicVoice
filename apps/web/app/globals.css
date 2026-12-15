@@ -1,0 +1,237 @@
+
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #080d1b;
+  color: #f8fafc;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.main-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 20px;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 8px 14px;
+  border: 1px solid #334155;
+  border-radius: 999px;
+  color: #a5b4fc;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 7vw, 64px);
+  margin: 0;
+  letter-spacing: -2px;
+}
+
+.hero h1 span {
+  color: #818cf8;
+}
+
+.hero p {
+  color: #94a3b8;
+  max-width: 480px;
+  line-height: 1.7;
+  margin: 16px auto 0;
+}
+
+.recorder-card {
+  width: 100%;
+  max-width: 480px;
+  padding: 32px;
+  background: #111827;
+  border: 1px solid #263248;
+  border-radius: 24px;
+}
+
+.recorder-heading {
+  text-align: center;
+}
+
+.microphone-icon {
+  font-size: 36px;
+  margin-bottom: 14px;
+}
+
+.recorder-heading h2 {
+  font-size: 22px;
+  margin: 0;
+}
+
+.recorder-heading p,
+.recorder-note {
+  font-size: 13px;
+  color: #94a3b8;
+  line-height: 1.6;
+}
+
+.status-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 30px;
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background: #64748b;
+  border-radius: 50%;
+}
+
+.status-dot-active {
+  background: #ef4444;
+  box-shadow: 0 0 12px #ef4444;
+  animation: pulse 1.2s infinite;
+}
+
+.timer {
+  font-size: 52px;
+  font-weight: 700;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  margin: 20px 0 30px;
+}
+
+.button-group {
+  display: flex;
+  gap: 12px;
+}
+
+.button {
+  flex: 1;
+  padding: 14px 18px;
+  border: 0;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.button-primary {
+  background: #6366f1;
+  color: white;
+}
+
+.button-primary:hover:not(:disabled) {
+  background: #4f46e5;
+}
+
+.button-danger {
+  background: #dc2626;
+  color: white;
+}
+
+.button-secondary {
+  background: #263248;
+  color: white;
+}
+
+.recording-preview {
+  margin-top: 30px;
+  padding-top: 24px;
+  border-top: 1px solid #334155;
+}
+
+.recording-preview h3 {
+  font-size: 15px;
+  margin: 0 0 16px;
+}
+
+.audio-player {
+  width: 100%;
+}
+
+.file-details {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  color: #94a3b8;
+  font-size: 12px;
+  margin: 14px 0 20px;
+  overflow-wrap: anywhere;
+}
+
+.message {
+  margin-top: 20px;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.message p {
+  margin: 4px 0;
+}
+
+.message-error {
+  background: #451a1a;
+  color: #fca5a5;
+}
+
+.message-success {
+  background: #12352c;
+  color: #86efac;
+}
+
+.recorder-note {
+  text-align: center;
+  margin: 24px 0 0;
+}
+
+.footer {
+  margin-top: 36px;
+  color: #64748b;
+  font-size: 12px;
+  text-align: center;
+}
+
+@keyframes pulse {
+  50% {
+    opacity: 0.4;
+  }
+}
+
+@media (max-width: 480px) {
+  .recorder-card {
+    padding: 22px;
+  }
+
+  .button-group {
+    flex-direction: column;
+  }
+}
